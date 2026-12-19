@@ -42,6 +42,22 @@
             #endregion
 
 
+            #region d. Add all shipments to the DeliveryCenter
+            DeliveryCenter deliveryCenter = new DeliveryCenter();
+            deliveryCenter.CenterName = InputHelper.ReadNonEmptyString("Enter Delivery Center Name: ");
+            AddToCenter(deliveryCenter, standardShipment);
+            AddToCenter(deliveryCenter, expressShipment);
+            AddToCenter(deliveryCenter, internationalShipment);
+            Console.WriteLine();
+            #endregion
+
+
+
+
+
+
+
+
 
 
         }
