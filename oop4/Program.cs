@@ -64,6 +64,14 @@
             deliveryCenter.PrintTrackingStatuses();
             #endregion
 
+            #region g. Print the insurance cost of every shipment
+            Console.WriteLine("==========================================");
+            Console.WriteLine("Insurance");
+            DeliveryReport.PrintInsurance(standardShipment);
+            DeliveryReport.PrintInsurance(expressShipment);
+            DeliveryReport.PrintInsurance(internationalShipment);
+            #endregion
+
 
 
 
