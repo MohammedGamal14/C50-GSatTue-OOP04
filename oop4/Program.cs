@@ -82,17 +82,17 @@
             }
             #endregion
 
-
-
-
-
-
-
-
-
-
-
-
+            #region i. IInsurable[] array
+            Console.WriteLine("==========================================");
+            Console.WriteLine("IInsurable[]");
+            IInsurable[] insurableShipments = { standardShipment, expressShipment, internationalShipment };
+            foreach (IInsurable currentInsurable in insurableShipments)
+            {
+                Console.WriteLine(currentInsurable.CalculateInsurance().ToString("F2") + " EGP");
+            }
+            Console.WriteLine("==========================================");
+            Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
+            #endregion
 
 
         }
