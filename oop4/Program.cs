@@ -72,6 +72,16 @@
             DeliveryReport.PrintInsurance(internationalShipment);
             #endregion
 
+            #region h. ITrackable[] array
+            Console.WriteLine("==========================================");
+            Console.WriteLine("ITrackable[]");
+            ITrackable[] trackableShipments = { standardShipment, expressShipment, internationalShipment };
+            foreach (ITrackable currentTrackable in trackableShipments)
+            {
+                DeliveryReport.PrintShipment(currentTrackable);
+            }
+            #endregion
+
 
 
 
