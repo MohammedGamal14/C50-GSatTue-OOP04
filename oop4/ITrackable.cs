@@ -4,7 +4,8 @@ using System.Text;
 
 namespace oop4
 {
-    internal class ITrackable
+    public interface ITrackable
     {
+        string GetTrackingStatus();
     }
 }

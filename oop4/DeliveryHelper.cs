@@ -4,7 +4,11 @@ using System.Text;
 
 namespace oop4
 {
-    internal class DeliveryHelper
+    public static class DeliveryHelper
     {
+        public static void PrintShipmentDetails(Shipment shipment)
+        {
+            shipment.PrintShipment();
+        }
     }
 }
