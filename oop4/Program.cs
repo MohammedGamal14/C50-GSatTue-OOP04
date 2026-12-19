@@ -58,6 +58,13 @@
             deliveryCenter.PrintAllShipments();
             #endregion
 
+            #region f. Print the tracking status of every shipment
+            Console.WriteLine("==========================================");
+            Console.WriteLine("Tracking Status");
+            deliveryCenter.PrintTrackingStatuses();
+            #endregion
+
+
 
 
 
