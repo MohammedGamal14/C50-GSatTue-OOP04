@@ -30,12 +30,23 @@
                Yes, it can implement as many interfaces as needed. */
             #endregion
 
+            #region a, b, c. Create the three shipments
+            Console.WriteLine("--- Standard Shipment Data ---");
+            StandardShipment standardShipment = ReadStandardShipment();
+
+            Console.WriteLine("--- Express Shipment Data ---");
+            ExpressShipment expressShipment = ReadExpressShipment();
+
+            Console.WriteLine("--- International Shipment Data ---");
+            InternationalShipment internationalShipment = ReadInternationalShipment();
+            #endregion
 
 
 
 
-            #region  Helper methods
-            static DeliveryAddress ReadAddress()
+        }
+        #region  Helper methods
+        static DeliveryAddress ReadAddress()
             {
                 string city = InputHelper.ReadNonEmptyString("City: ");
                 string street = InputHelper.ReadNonEmptyString("Street: ");
@@ -92,6 +103,5 @@
                 }
             }
             #endregion
-        }
     }
 }
