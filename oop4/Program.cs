@@ -41,7 +41,6 @@
             InternationalShipment internationalShipment = ReadInternationalShipment();
             #endregion
 
-
             #region d. Add all shipments to the DeliveryCenter
             DeliveryCenter deliveryCenter = new DeliveryCenter();
             deliveryCenter.CenterName = InputHelper.ReadNonEmptyString("Enter Delivery Center Name: ");
@@ -50,6 +49,17 @@
             AddToCenter(deliveryCenter, internationalShipment);
             Console.WriteLine();
             #endregion
+
+            #region e. Print all shipment details
+            Console.WriteLine("==========================================");
+            Console.WriteLine("Delivery Center : " + deliveryCenter.CenterName);
+            Console.WriteLine("==========================================");
+            Console.WriteLine();
+            deliveryCenter.PrintAllShipments();
+            #endregion
+
+
+
 
 
 
